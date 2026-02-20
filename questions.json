@@ -1,0 +1,319 @@
+{
+  "heading": "G6_Subtraction",
+  "topics": [
+    {
+      "heading": "Subtraction",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the difference. 4000 - 2999"],
+    "options": [
+      { "text": "1001" },
+      { "text": "301" },
+      { "text": "101" },
+      { "text": "1000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the missing values."],
+    "options": [
+      { "text": "a=7, b=7, c=7, d=6" },
+      { "text": "a=7, b=0, c=3, d=1" },
+      { "text": "a=0, b=3, c=7, d=5" },
+      { "text": "a=7, b=0, c=7, d=6" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["The difference of 2899 and 5000 is:"],
+    "options": [
+      { "text": "2001" },
+      { "text": "2101" },
+      { "text": "2111" },
+      { "text": "2011" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Select the correct option."],
+    "options": [
+      { "text": "a=2, b=7, c=7, d=1" },
+      { "text": "a=1, b=9, c=7, d=1" },
+      { "text": "a=9, b=2, c=3, d=1" },
+      { "text": "a=9, b=7, c=7, d=1" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Find the difference: 7000 − 3999"],
+    "options": [
+      { "text": "2001" },
+      { "text": "3001" },
+      { "text": "3011" },
+      { "text": "2999" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Aarav is solving 838 − 416 by breaking it into parts.<br> He writes: Step 1: 800 − 400 = 400<br> What should be the next step?"],
+    "options": [
+      { "text": "30 − 10 = 20" },
+      { "text": "30 − 20 = 10" },
+      { "text": "30 − 6 = 24" },
+      { "text": "8 − 6 = −3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Meera is solving 628 − 315 using the breaking into parts strategy.<br> She writes: Step 1: 600 − 300 = 300<br> Step 2: 20 − 10 = 10 <br>What should be the next step?"],
+    "options": [
+      { "text": "8 − 5 = 3" },
+      { "text": "5 − 3 = 2" },
+      { "text": "5 − 1 = 4" },
+      { "text": "6 − 2 = 4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Vivian is solving 821 − 320 by breaking into parts:<br> Step 1: 800 − 300 = 500<br> Step 2: 20 − 20 = 0 <br>Step 3: 1 − 0 = 1 <br>Find the error."],
+    "options": [
+      { "text": "Step 1 is wrong" },
+      { "text": "Step 2 is wrong" },
+      { "text": "Step 3 is wrong" },
+      { "text": "All steps are correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["What is the correct method to solve 764 − 251 by breaking into parts?"],
+    "options": [
+      { "text": "700 − 400, then 60 − 70, then 4 − 5" },
+      { "text": "700 − 300, then 60 − 60, then 4 − 3" },
+      { "text": "700 − 100, then 60 − 40, then 4 − 2" },
+      { "text": "700 − 200, then 60 − 50, then 4 − 1" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Select the correct breaking into parts method for 683 − 472."],
+    "options": [
+      { "text": "600 − 400 = 200, 80 − 60 = 20, 3 − 3 = 0" },
+      { "text": "600 − 400 = 200, 80 − 70 = 10, 3 − 2 = 1" },
+      { "text": "600 − 400 = 200, 80 − 70 = 10, 3 − 1 = 2" },
+      { "text": "600 − 400 = 200, 70 − 70 = 0, 3 − 3 = 0" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Find the difference: 9000 − 4789"],
+    "options": [
+      { "text": "5211" },
+      { "text": "3221" },
+      { "text": "4321" },
+      { "text": "4211" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Aarav is solving 764 − 532 by breaking it into parts.<br> He writes: Step 1: 700 − 500 = 200 <br>What should be the next step?"],
+    "options": [
+      { "text": "60 − 10 = 50" },
+      { "text": "60 − 20 = 40" },
+      { "text": "60 − 30 = 30" },
+      { "text": "4 − 2 = 2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Meera is solving 846 − 423 by the breaking into parts strategy. <br>She writes: Step 1: 800 − 400 = 400<br> Step 2: 40 − 20 = 20<br> What should be the next step?"],
+    "options": [
+      { "text": "6 − 3 = 3" },
+      { "text": "3 − 2 = 1" },
+      { "text": "6 − 2 = 4" },
+      { "text": "4 − 3 = 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Aarav is solving 758 − 328 by breaking it into parts.<br> He writes: Step 1: 700 − 300 = 400<br> What should be the next step?"],
+    "options": [
+      { "text": "50 − 20 = 30" },
+      { "text": "50 − 30 = 20" },
+      { "text": "40 − 20 = 20" },
+      { "text": "8 − 8 = 0" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Vanessa is solving 942 − 520 by breaking into parts:<br> Step 1: 900 − 500 = 400<br> Step 2: 40 − 20 = 20 <br>Step 3: 2 − 0 = 2 Find the error."],
+    "options": [
+      { "text": "Step 1 is wrong" },
+      { "text": "Step 2 is wrong" },
+      { "text": "Step 3 is wrong" },
+      { "text": "All steps are correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["What is the correct method to solve 853 − 312 using breaking into parts?"],
+    "options": [
+      { "text": "800 − 300, 50 − 20, 3 − 1" },
+      { "text": "800 − 300, 50 − 10, 3 − 2" },
+      { "text": "800 − 300, 50 − 20, 3 − 2" },
+      { "text": "800 − 300, 40 − 10, 3 − 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["What is the result of the subtraction 8000 − 4769?"],
+    "options": [
+      { "text": "3231" },
+      { "text": "4231" },
+      { "text": "3431" },
+      { "text": "4241" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Find the difference: 6000 − 2548"],
+    "options": [
+      { "text": "3452" },
+      { "text": "3362" },
+      { "text": "3542" },
+      { "text": "3252" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["Find the difference: 9000 − 5876"],
+    "options": [
+      { "text": "3324" },
+      { "text": "3224" },
+      { "text": "3424" },
+      { "text": "3124" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["Work out the subtraction: 5000 − 2679"],
+    "options": [
+      { "text": "2221" },
+      { "text": "2321" },
+      { "text": "2421" },
+      { "text": "2331" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": ["The difference 18.3 − 3.65 is written as 1465.<br>Where should the decimal point be placed in the answer?"],
+    "options": [
+      { "text": "After 6" },
+      { "text": "Before 5" },
+      { "text": "After 4" },
+      { "text": "After 5" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": ["Find the difference of 18.4 and 6.75<br>Difference = ______.______"],
+    "input": ["",""],
+    "answer": ["11","65"]
+  },
+  {
+    "questionNo": 23,
+    "question": ["Find the difference of 20.6 and 9.84<br>Difference = ______.______"],
+    "input": ["",""],
+    "answer": ["10","76"]
+  },
+  {
+    "questionNo": 24,
+    "question": ["Find the difference of 14.25 and 7.58<br>Difference = ______.______"],
+    "input": ["",""],
+    "answer": ["6","67"]
+  },
+  {
+    "questionNo": 25,
+    "question": ["Find the missing digit."],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 26,
+    "question": ["Four numbers are given below:<br>96, 54, 42, 18<br>Select two numbers that have a difference of 42.<br>______ and ______"],
+    "input": ["",""],
+    "answer": ["96","54"],
+    "orderNotImportant": true
+  },
+  {
+    "questionNo": 27,
+    "question": ["85 > ___ - 20<br>Which of the following numbers can go in the box?"],
+    "options": [
+      { "text": "95" },
+      { "text": "105" },
+      { "text": "110" },
+      { "text": "115" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": ["63,480 → 63,380<br>To change the calculator screen to show the second number, I would press:<br><drop>_____</drop> ______"],
+    "type": "drop-down",
+    "operators": ["+","-","×","÷"],
+    "input": ["",""],
+    "answer": ["-","100"]
+  },
+  {
+    "questionNo": 29,
+    "question": ["If we decrease 720 by 120, the result is 600.<br>State whether the statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": ["If we decrease 1980 by 189, the result is 1792.<br>State whether the statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
